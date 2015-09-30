@@ -18,7 +18,7 @@ class UserModel < SeededModel
 end
 ```
 
-Also, if for some reason, you wanted to run your test code without this randomness, you could do this:
+Also, if for some reason, you then wanted to run your test code without this randomness, you could do this:
 
 ```Ruby
 user = UserModel.new(seed: '12345678')
